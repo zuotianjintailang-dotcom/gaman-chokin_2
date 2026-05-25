@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>我慢貯金</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="splash" class="splash-screen">
+        <div class="splash-logo">💰 GAMAN 💰</div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>我慢貯金</h1>
+            <div class="total-box" id="total-box">
+                <p>現在の浮いたお金</p>
+                <h2 id="total-amount">¥0</h2>
+            </div>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="gaman-item" placeholder="品名 (例: カフェラテ)">
+                <input type="number" id="gaman-price" placeholder="金額 (円)">
+                
+                <button id="add-btn" class="btn-gaman">我慢した！ (+)</button>
+                <button id="waste-btn" class="btn-waste">買っちゃった… (-)</button>
+            </div>
+
+            <section class="history">
+                <h3>これまでの記録</h3>
+                <ul id="history-list"></ul>
+                <button id="clear-btn" class="btn-clear">リセット</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
